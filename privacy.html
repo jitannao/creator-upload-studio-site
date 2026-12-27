@@ -26,6 +26,7 @@
     <li>Permission to upload videos to your channel.</li>
     <li>The status of videos the app uploaded, to check that they finished processing and who can see them.</li>
     <li>If you click Allow comments, permission to post comments as you. Google's version of this permission also covers managing your videos, comments and captions, but the app only uses it to post the comments you write.</li>
+    <li>If you click Allow stats, view-only access to YouTube Analytics for your channel. The app reads your subscriber count and, for your own videos, views, likes, comment counts, shares, watch time, when viewers stop watching, where views came from and subscribers gained.</li>
   </ul>
   <p><strong>From Facebook and Instagram</strong>, after you approve it:</p>
   <ul>
@@ -33,23 +34,28 @@
     <li>Permission to publish Reels to your Instagram account, and how much of your publishing limit is left.</li>
     <li>The status and link of Reels the app publishes. If the app can't tell whether a Reel went out, it reads the ID, caption, link and time of up to 10 recent posts so it doesn't post twice.</li>
     <li>If you click Allow comments, permission to manage comments on your Instagram account. The app only uses it to post the comments you write on your own Reels.</li>
+    <li>If you click Allow stats, view-only access to insights for your Instagram account. The app reads your follower count and, for your own Reels, views, reach, likes, comment counts, shares, saves, reposts, watch time and skip rate.</li>
     <li>Business portfolio access, if you turn that option on. It is used only to find a Page that belongs to a portfolio.</li>
   </ul>
+  <p>These numbers are totals. They don't tell the app who watched.</p>
   <p>The app does not read your messages, contacts or followers, or the comments other people leave. It never sees your Google, Facebook or Instagram password.</p>
 
   <h2>How the data is used</h2>
-  <p>It is used only to connect your accounts, publish and schedule the videos you choose, post the comments you write, and show you the result. It is not used for advertising, profiling or analytics, or to train AI models.</p>
+  <p>It is used only to connect your accounts, publish and schedule the videos you choose, post the comments you write, show you the result, and, if you allow stats, show how your own videos are doing and get suggestions for improving them. It is not used for advertising or for building profiles of viewers, and the app does not use it to train AI models.</p>
 
   <h2>Where it is kept</h2>
   <p>Everything the app keeps is stored on the owner's Mac. There is no Creator Upload Studio server that stores it. Facebook's sign-in reply passes through this website on its way to the Mac, as described under <a href="#website">This website</a>. Sign-in tokens and app keys are encrypted, and the encryption key is held in the macOS Keychain. Anyone the owner allows to use or back up that Mac may hold a copy of its files.</p>
 
   <h2>Who it is shared with</h2>
-  <p>Your videos, titles, descriptions, captions, comments, thumbnails and settings are sent to YouTube or Instagram when you publish. Data is not sold. Apart from the website host described under <a href="#website">This website</a>, it is not shared with anyone else.</p>
+  <p>Your videos, titles, descriptions, captions, comments, thumbnails and settings are sent to YouTube or Instagram when you publish. Data is not sold.</p>
+  <p>When the owner asks Claude, an AI assistant made by Anthropic, how their videos are doing, Claude reads the numbers, titles and captions kept in the app, and Anthropic receives them as part of that chat. This only happens when the owner asks. Sign-in tokens are not included.</p>
+  <p>Apart from that and the website host described under <a href="#website">This website</a>, data is not shared with anyone else.</p>
   <p>Those companies handle what they receive under their own terms:</p>
   <ul>
     <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
     <li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. The app uses YouTube API Services, so by connecting YouTube you agree to these terms.</li>
     <li><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></li>
+    <li><a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a></li>
   </ul>
 
   <h2>Google user data</h2>
@@ -59,12 +65,13 @@
   <ul>
     <li><strong>Video files:</strong> the app's copy is removed about 1 day after publishing, 7 days if it was never used, or 30 days if a post failed or was missed. Files needed for a scheduled post are kept until it runs.</li>
     <li><strong>Post history, including your comments, and thumbnails:</strong> kept until you delete them in the app.</li>
+    <li><strong>Stats:</strong> per-video numbers are replaced each time they update. Daily totals are kept for up to 400 days. Both are deleted when you disconnect the account.</li>
     <li><strong>Account access:</strong> kept until you disconnect the account.</li>
   </ul>
 
   <h2 id="delete">How to delete your data</h2>
   <ol>
-    <li>In the app, click <strong>Disconnect</strong> next to YouTube or Instagram. This deletes the saved access from the Mac and asks Google or Meta to cancel it.</li>
+    <li>In the app, click <strong>Disconnect</strong> next to YouTube or Instagram. This deletes the saved access and stats from the Mac and asks Google or Meta to cancel it.</li>
     <li>In the app, delete entries under <strong>History</strong> and <strong>Recent videos</strong>.</li>
     <li>You can also cancel access from outside the app, in your <a href="https://security.google.com/settings/security/permissions">Google security settings</a> or in Facebook's settings under <strong>Business integrations</strong>.</li>
   </ol>
